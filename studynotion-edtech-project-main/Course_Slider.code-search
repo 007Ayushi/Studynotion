@@ -1,0 +1,17 @@
+# Query: Course_Slider
+# ContextLines: 1
+
+4 results - 1 file
+
+studynotion-edtech-project-main\src\pages\Catalog.jsx:
+    8  import CourseCard from "../components/core/Catalog/Course_Card"
+    9: import Course_Slider from "../components/core/Catalog/Course_Slider"
+   10  import { apiConnector } from "../services/apiConnector"
+
+  104          <div>
+  105:           <Course_Slider
+  106              Courses={catalogPageData?.data?.selectedCategory?.courses}
+
+  115          <div className="py-8">
+  116:           <Course_Slider
+  117              Courses={catalogPageData?.data?.differentCategory?.courses}
